@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Wells AI
 
-## Getting Started
+Vertical contextual AI for elite client experiences.
 
-First, run the development server:
+**Wells AI** is the standalone AI platform for Wells Onyx. It powers better client experiences across our practice groups — executive search, strategy, partnerships, and beyond — using proprietary vertical intelligence.
+
+Modeled after leaders like Sierra, but built for professional services with our own use cases.
+
+## Live
+
+- Vercel: https://wells-jhdlrnlda-wellsonyxs-projects.vercel.app
+- GitHub: https://github.com/WellsOnyx/WellsAI-Platform
+
+## Philosophy
+
+- Vertical-first: Deep domain understanding for search, strategy, and partnerships — not generic agents.
+- Use our practice groups as the proving ground: Executive Search (candidate intelligence, outreach, briefs), Strategy (ecosystem mapping, partner identification), etc.
+- "Maniacally automate the middle" while keeping human relationships front-and-center.
+- Labeled intelligence with full provenance and auditability.
+- Built for operators who carry real risk.
+
+## Getting Started (Local)
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 16 (App Router) + TypeScript + Tailwind
+- Premium onyx + gold design language
+- Ready for AI integrations (Grok, custom reasoning engines)
 
-## Learn More
+## Next Steps
 
-To learn more about Next.js, take a look at the following resources:
+This is the fresh foundation. We'll add:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Product demo (AI for executive search use case)
+- Use case pages for each practice group
+- Dashboard / platform preview
+- Integration points for portfolio companies
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built clean. Standalone. High bar.
